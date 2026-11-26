@@ -1,3 +1,4 @@
-Ticket Booking Module
+Train Search and Ticket Booking Module
 Route: Delhi to Mumbai
 Seats Available: 120
+Status: Active
